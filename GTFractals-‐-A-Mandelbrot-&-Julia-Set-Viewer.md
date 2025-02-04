@@ -1,5 +1,3 @@
-# GTFractals - A Mandelbrot & Julia Set Viewer
-
 GTFractals is a simple **Mandelbrot and Julia set viewer**, built using **C++** and the **Win32 API**.  
 It is designed for **Visual Studio (Visual C++)** and aims to provide a lightweight, dependency-free fractal visualization experience.
 
